@@ -120,11 +120,6 @@ Working on a crypto application using Flutter (frontend) and Firebase (backend).
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=minhduy6868&theme=vue" />
 
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/salesp07/salesp07/output/github-contribution-grid-snake.svg" />
-</div>
-
 ---
 
 <h2 align="center">🔥 GitHub Stats 🔥</h2>
