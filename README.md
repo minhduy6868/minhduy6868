@@ -59,8 +59,8 @@ Zero-subscription, browser-native apps (open `index.html` offline or run live):
 | Tool | What It Does | Live Demo | Payhip Pro |
 | :--- | :--- | :---: | :---: |
 | **FolioDesk Lite** | Invoice, proposal & A4 PDF generator | [Live Demo](https://minhduy6868.github.io/foliodesk-lite/demo/) | [Pro ($11.40 w/ `FOLIODESK40`)](https://payhip.com/b/fgPjn) |
-| **ContractCraft Lite** | Freelance SOW & HTML5 Canvas e-signature tool | [Live Demo](https://minhduy6868.github.io/contractcraft-lite/demo/) | — |
-| **RateCard Lite** | Hourly/day rate calculator & A4 quote PDF | [Live Demo](https://minhduy6868.github.io/ratecard-lite/demo/) | — |
+| **ContractCraft Lite** | Freelance SOW & HTML5 Canvas e-signature tool | [Live Demo](https://minhduy6868.github.io/contractcraft-lite/demo/) | [3-App Bundle ($17.40 w/ `FOLIODESK40`)](https://payhip.com/b/CZM7r) |
+| **RateCard Lite** | Hourly/day rate calculator & A4 quote PDF | [Live Demo](https://minhduy6868.github.io/ratecard-lite/demo/) | [3-App Bundle ($17.40 w/ `FOLIODESK40`)](https://payhip.com/b/CZM7r) |
 
 ---
 
