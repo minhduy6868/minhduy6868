@@ -10,7 +10,8 @@
 
 <p align="center">
 Full-stack Developer — Mobile-focused <br/>
-Vietnamese | English | Japanese
+Vietnamese | English | Japanese <br/>
+<strong>Available for 24–48h Express Builds ($49–$199): <a href="https://minhduy6868.github.io/">minhduy6868.github.io</a></strong>
 </p>
 
 ---
