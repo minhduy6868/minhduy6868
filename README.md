@@ -11,12 +11,13 @@
 <p align="center">
 Full-stack Developer — Mobile-focused <br/>
 Vietnamese | English | Japanese <br/>
-<strong>Available for 24–48h Express Builds ($49–$199): <a href="https://minhduy6868.github.io/">minhduy6868.github.io</a></strong>
+<strong>Portfolio &amp; CV (EN/JP): <a href="https://minhduy.tech">minhduy.tech</a></strong> · <strong>24–48h Express Builds ($49–$199): <a href="https://minhduy6868.github.io/">minhduy6868.github.io</a></strong>
 </p>
 
 ---
 
 ## 📫 How to reach me
+- Portfolio & CV: **https://minhduy.tech**
 - Email: **minhduyy4167@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
