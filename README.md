@@ -54,6 +54,15 @@ Main focus: **Flutter, React Native, Kotlin, TypeScript, Java**
 
 ---
 
+## 🚀 Flagship SaaS & Commercial Products
+
+### **OmaiShort — AI Short-Video SaaS Studio**
+Turns scripts, news URLs, topics, or GitHub READMEs into `1080×1920 @ 30fps` vertical shorts (FastAPI + React 19 + FFmpeg Karaoke ASS + Edge-TTS/ElevenLabs + Cloudflare D1 + AWS EC2 + Billing/Auth/Admin).
+- **Live Showcase:** [omaishort.ourvibe.tech](https://omaishort.ourvibe.tech) · **Repo:** [omaishort---short-video-creation](https://github.com/minhduy6868/omaishort---short-video-creation)
+- **Commercial License & Guided Setup ($49):** [Get on Payhip](https://payhip.com/b/WVYgo) · Done-for-you EC2/Cloudflare deploy ($149): `minhduyy4167@gmail.com`
+
+---
+
 ## 🛠 IndieStudio — Free Offline Tools for Freelancers (MIT)
 
 Zero-subscription, browser-native apps (open `index.html` offline or run live):
