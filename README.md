@@ -61,6 +61,11 @@ Turns scripts, news URLs, topics, or GitHub READMEs into `1080×1920 @ 30fps` ve
 - **Live Showcase:** [omaishort.ourvibe.tech](https://omaishort.ourvibe.tech) · **Repo:** [omaishort---short-video-creation](https://github.com/minhduy6868/omaishort---short-video-creation)
 - **Commercial License & Guided Setup ($49):** [Get on Payhip](https://payhip.com/b/WVYgo) · Done-for-you EC2/Cloudflare deploy ($149): `minhduyy4167@gmail.com`
 
+### **Flutter Production Bundle — PeerTask P2P + Expense OCR**
+Two production Flutter codebases ready for commercial/white-label deployment: (1) Offline-first P2P Collaborative Whiteboard & Kanban (`peer_task_client` + Node/Socket.IO/PostgreSQL `peer_task_server`) and (2) On-device ML Kit Receipt OCR + Cloudflare D1 (`mob-lab-expense-ocr`).
+- **Live OCR Demo:** [vku-expense-ocr.pages.dev](https://vku-expense-ocr.pages.dev) · **Repos:** [peer_task_client](https://github.com/minhduy6868/peer_task_client) · [mob-lab-expense-ocr](https://github.com/minhduy6868/mob-lab-expense-ocr)
+- **Commercial Bundle License & Setup ($39):** [Get on Payhip](https://payhip.com/b/fmt0P) · Custom branding & backend deploy ($149): `minhduyy4167@gmail.com`
+
 ---
 
 ## 🛠 IndieStudio — Free Offline Tools for Freelancers (MIT)
